@@ -1,4 +1,5 @@
 # Coupons Dataset — Key Insights
+Jupyter notebook: https://github.com/csdmichael/AIML-PracticalApp-WillCustomerAcceptCoupon/blob/main/prompt.ipynb
 
 ## Data Cleaning
 - Removed 74 duplicate rows.
